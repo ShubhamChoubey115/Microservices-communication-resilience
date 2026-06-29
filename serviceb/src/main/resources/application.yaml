@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: serviceb
+server:
+  port: 8085
+eureka:
+  client:
+    register-with-eureka: true
+    fetch-registry: true
